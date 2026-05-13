@@ -101,7 +101,7 @@
         <div class="container">
             {{ setting('copyright') }} | @lang('messages.copyright')
             <p style="margin-top: 10px;font-size: 10px;">
-                <a class="mention" href="https://discord.gg/wmYrG2c" target="_blank">
+                <a class="mention" href="https://lank.li/discord-linedev" target="_blank">
                     Designed with <i style="color: orangered;" class="fas fa-heart"></i> by Captain34 taken over by Latshow
                 </a>
             </p>
