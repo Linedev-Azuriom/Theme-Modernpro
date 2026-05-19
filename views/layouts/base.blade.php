@@ -105,7 +105,7 @@
                             @if(!theme_config('footer.liens.serveurliste.active'))
                                 <a href="@if(!theme_config('footer.liens.serveurliste.link')) https://www.serveurliste.com @else {{theme_config('footer.liens.serveurliste.link')}} @endif"
                                    target="_blank">
-                                    Votez pour {{site_name()}} sur <span class="fw-bold">serveurliste.com</span>
+                                    {!! trans('theme::theme.vote_serveurliste', ['name' => site_name()]) !!}
                                 </a>
                             @endif
                             @foreach(theme_config('footer_links') ?? [] as $link)
@@ -130,7 +130,7 @@
             {{ setting('copyright') }} | @lang('messages.copyright')
             <p style="margin-top: 10px;font-size: 10px;">
                 <a class="mention" href="https://discord.gg/wmYrG2c" target="_blank">
-                    Designed with <i style="color: orangered;" class="bi bi-heart-fill"></i> by Latshow
+                    {{ trans('theme::theme.credit') }}
                 </a>
             </p>
         </div>

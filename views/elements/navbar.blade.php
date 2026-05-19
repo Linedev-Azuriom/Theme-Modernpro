@@ -30,13 +30,13 @@
             @guest
                 <li class="item">
                     <a href="{{ route('login') }}">
-                        {{ trans('auth.login') }}
+                        <i class="bi bi-box-arrow-in-right"></i> {{ trans('auth.login') }}
                     </a>
                 </li>
                 @if(Route::has('register'))
                     <li class="item">
                         <a href="{{ route('register') }}">
-                            {{ trans('auth.register') }}
+                            <i class="bi bi-person-plus-fill"></i> {{ trans('auth.register') }}
                         </a>
                     </li>
                 @endif
@@ -96,24 +96,24 @@
 
                     <div class="dropdown-menu dropdown-menu-right" aria-labelledby="userDropdown">
                         <a class="dropdown-item" href="{{ route('profile.index') }}">
-                            {{ trans('messages.nav.profile') }}
+                            <i class="bi bi-person"></i> {{ trans('messages.nav.profile') }}
                         </a>
 
                         @foreach(plugins()->getUserNavItems() ?? [] as $navId => $navItem)
                             <a class="dropdown-item" href="{{ route($navItem['route']) }}">
-                                {{ trans($navItem['name']) }}
+                                <i class="{{ $navItem['icon'] ?? 'bi bi-three-dots' }}"></i> {{ $navItem['name'] }}
                             </a>
                         @endforeach
 
                         @if(Auth::user()->hasAdminAccess())
                             <a class="dropdown-item" href="{{ route('admin.dashboard') }}">
-                                {{ trans('messages.nav.admin') }}
+                                <i class="bi bi-speedometer2"></i> {{ trans('messages.nav.admin') }}
                             </a>
                         @endif
 
                         <a class="dropdown-item" href="{{ route('logout') }}"
                            onclick="event.preventDefault(); document.getElementById('logout-form').submit();">
-                            {{ trans('auth.logout') }}
+                            <i class="bi bi-box-arrow-right"></i> {{ trans('auth.logout') }}
                         </a>
 
                         <form id="logout-form" action="{{ route('logout') }}" method="POST" class="d-none">
@@ -183,14 +183,14 @@
         @guest
             <li class="item">
                 <a href="{{ route('login') }}">
-                    <span class="name">{{ trans('auth.login') }}</span>
+                    <span class="name"><i class="bi bi-box-arrow-in-right"></i> {{ trans('auth.login') }}</span>
                 </a>
             </li>
 
             @if(Route::has('register'))
                 <li class="item">
                     <a href="{{ route('register') }}">
-                        <span class="name">{{ trans('auth.register') }}</span>
+                        <span class="name"><i class="bi bi-person-plus-fill"></i> {{ trans('auth.register') }}</span>
                     </a>
                 </li>
             @endif
@@ -245,24 +245,24 @@
                 </a>
                 <div class="dropdown-menu" aria-labelledby="notificationsDropdown">
                     <a class="dropdown-item" href="{{ route('profile.index') }}">
-                        {{ trans('messages.nav.profile') }}
+                        <i class="bi bi-person"></i> {{ trans('messages.nav.profile') }}
                     </a>
 
                     @foreach(plugins()->getUserNavItems() ?? [] as $navId => $navItem)
                         <a class="dropdown-item" href="{{ route($navItem['route']) }}">
-                            {{ trans($navItem['name']) }}
+                            <i class="{{ $navItem['icon'] ?? 'bi bi-three-dots' }}"></i> {{ $navItem['name'] }}
                         </a>
                     @endforeach
 
                     @if(Auth::user()->hasAdminAccess())
                         <a class="dropdown-item" href="{{ route('admin.dashboard') }}">
-                            {{ trans('messages.nav.admin') }}
+                            <i class="bi bi-speedometer2"></i> {{ trans('messages.nav.admin') }}
                         </a>
                     @endif
 
                     <a class="dropdown-item" href="{{ route('logout') }}"
                        onclick="event.preventDefault(); document.getElementById('logout-form').submit();">
-                        {{ trans('auth.logout') }}
+                        <i class="bi bi-box-arrow-right"></i> {{ trans('auth.logout') }}
                     </a>
 
                     <form id="logout-form" action="{{ route('logout') }}" method="POST" class="d-none">
