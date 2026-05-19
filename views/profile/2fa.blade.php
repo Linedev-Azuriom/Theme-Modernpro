@@ -25,7 +25,7 @@
 
                             <div class="form-group">
                                 <label for="codeInput">{{ trans('messages.profile.2fa.code') }}</label>
-                                <input type="text" class="form-control @error('code') is-invalid @enderror " id="codeInput" name="code" placeholder="123 456">
+                                <input type="text" class="form-control @error('code') is-invalid @enderror " id="codeInput" name="code" placeholder="{{ trans('theme::theme.profile.2fa_placeholder') }}">
 
                                 @error('code')
                                 <span class="invalid-feedback" role="alert"><strong>{{ $message }}</strong></span>

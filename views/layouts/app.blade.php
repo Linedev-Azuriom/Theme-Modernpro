@@ -102,7 +102,7 @@
             {{ setting('copyright') }} | @lang('messages.copyright')
             <p style="margin-top: 10px;font-size: 10px;">
                 <a class="mention" href="https://lank.li/discord-linedev" target="_blank">
-                    Designed with <i style="color: orangered;" class="fas fa-heart"></i> by Captain34 taken over by Latshow
+                    {{ trans('theme::theme.credit') }}
                 </a>
             </p>
         </div>

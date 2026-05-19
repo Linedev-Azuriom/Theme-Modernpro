@@ -25,7 +25,7 @@
                                     <li>{{ trans('messages.profile.info.register', ['date' => format_date($user->created_at, true)]) }}</li>
                                     <li>{{ trans('messages.profile.info.money', ['money' => format_money($user->money)]) }}</li>
                                     @if($user->game_id)
-                                        <li>UUID: {{ $user->game_id }}</li>
+                                        <li>{{ trans('theme::theme.profile.uuid') }}: {{ $user->game_id }}</li>
                                     @endif
                                     <li>{{ trans('messages.profile.info.2fa', ['2fa' => trans_bool($user->hasTwoFactorAuth())]) }}</li>
                                 </ul>

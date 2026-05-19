@@ -6,7 +6,7 @@
     <div class="container content">
         <div class="page-container">
             <div class="page-container-content forum">
-                <h1 class="page-container-title">Forum</h1>
+                <h1 class="page-container-title">{{ trans('forum::messages.title') }}</h1>
                 @include('forum::elements.nav')
 
                 <h1 class="h2">{{ $forum->name }}</h1>

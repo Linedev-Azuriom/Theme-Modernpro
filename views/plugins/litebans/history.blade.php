@@ -89,7 +89,7 @@
                                 @forelse ($bans as $item)
                                     <tr class="text-nowrap">
                                         <td>
-                                            <span class="badge badge-danger text-uppercase">Ban</span>
+                                            <span class="badge badge-danger text-uppercase">{{ trans('theme::theme.punishments.ban') }}</span>
                                         </td>
                                         @if ($issued)
                                             <td>
@@ -133,7 +133,7 @@
                             <table class="table table-striped table-hover mt-4">
                                 <thead>
                                 <tr>
-                                    <th scope="col">Type</th>
+                                    <th scope="col">{{ trans('messages.fields.type') }}</th>
                                     @if ($issued)
                                         <th scope="col">{{ trans('litebans::messages.username') }}</th>
                                     @else
@@ -149,7 +149,7 @@
                                 <tbody>
                                 @forelse ($mutes as $item)
                                     <tr class="text-nowrap">
-                                        <td><span class="badge badge-warning text-uppercase">Mute</span></td>
+                                        <td><span class="badge badge-warning text-uppercase">{{ trans('theme::theme.punishments.mute') }}</span></td>
                                         @if ($issued)
                                             <td>
                                                 <img src="https://cravatar.eu/avatar/{{ $item->name }}/25"
@@ -207,7 +207,7 @@
                                 <tbody>
                                 @forelse ($kicks as $item)
                                     <tr class="text-nowrap">
-                                        <td><span class="badge badge-info">Kick</span></td>
+                                        <td><span class="badge badge-info">{{ trans('theme::theme.punishments.kick') }}</span></td>
                                         @if ($issued)
                                             <td>
                                                 <img src="https://cravatar.eu/avatar/{{ $item->name }}/25"
@@ -257,7 +257,7 @@
                                 <tbody>
                                 @forelse ($warnings as $item)
                                     <tr class="text-nowrap">
-                                        <td><span class="badge badge-info text-uppercase">Warn</span></td>
+                                        <td><span class="badge badge-info text-uppercase">{{ trans('theme::theme.punishments.warn') }}</span></td>
                                         @if ($issued)
                                             <td>
                                                 <img src="https://cravatar.eu/avatar/{{ $item->name }}/25"

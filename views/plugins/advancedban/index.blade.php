@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'AdvancedBan')
+@section('title', trans('theme::theme.advancedban_title'))
 
 @section('content')
     <div class="container">
@@ -39,7 +39,7 @@
                                         <span
                                             class="badge badge-info">{{ strftime('%H:%M', $punishment->end / 1000) }}</span>
                                     @else
-                                        N/A
+                                        {{ trans('theme::theme.na') }}
                                     @endif
                                 </td>
                                 <td class="text-right">

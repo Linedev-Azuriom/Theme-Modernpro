@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Payment')
+@section('title', trans('theme::theme.payment_title'))
 
 @section('content')
     <div class="container content">
