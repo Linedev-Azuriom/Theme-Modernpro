@@ -1,5 +1,6 @@
 $color-primary: #212227;
 $color-primary-transparent: rgba(33, 34, 39, 0.4);
+$color-primary-semi: rgba(33, 34, 39, 0.8);
 $color-secondary: #2E2E34;
 $color-tertiary: #EFB702;
 
@@ -26,6 +27,17 @@ $color-green: #9BF3B9;
     --bs-danger: #ff5956;
 
     --bs-border-color-translucent: #{$color-white};
+
+    /* Tableaux */
+    --mod-table-head-bg: #{$color-tertiary};
+    --mod-table-head-color: #{$color-primary};
+    --mod-table-body-bg: #ebebeb;
+    --mod-table-border: rgba(33, 34, 39, 0.12);
+    --mod-table-row-hover: rgba(239, 183, 2, 0.10);
+
+    /* Pagination */
+    --mod-page-link-bg: #f0f0f0;
+    --mod-page-link-border: rgba(33, 34, 39, 0.18);
 
     .btn:hover {
         --bs-btn-hover-color: #{$color-primary};
@@ -59,6 +71,17 @@ $color-green: #9BF3B9;
     --bs-danger: #ff5956;
 
     --bs-border-color-translucent: #{$color-primary};
+
+    /* Tableaux */
+    --mod-table-head-bg: #{$color-primary};
+    --mod-table-head-color: #{$color-tertiary};
+    --mod-table-body-bg: #{$color-secondary};
+    --mod-table-border: rgba(221, 221, 221, 0.08);
+    --mod-table-row-hover: rgba(239, 183, 2, 0.06);
+
+    /* Pagination */
+    --mod-page-link-bg: #{$color-primary};
+    --mod-page-link-border: rgba(221, 221, 221, 0.12);
 
     .btn:hover {
         --bs-btn-hover-color: #{$color-primary};

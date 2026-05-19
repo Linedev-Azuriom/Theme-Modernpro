@@ -70,55 +70,101 @@ h1 {
    Table
 =============================== */
 
-.table {
-    overflow: auto;
-}
-
 table,
 .table {
     width: 100%;
-    min-width: auto;
-    text-align: start;
-    margin: 0;
-    border-spacing: 0;
-    padding: 5px;
-    background-color: var(--bs-primary);
     border-collapse: collapse;
-    color: $color-white;
-    border-radius: 0;
-    border: none;
-    font-weight: bold;
+    font-size: .875rem;
 
-
-    thead {
-        color: $color-primary;
+    thead th {
+        padding: 8px 14px;
+        font-size: .72rem;
+        font-weight: 700;
         text-transform: uppercase;
-
-        th {
-            width: 20%;
-            padding: 16px;
-            text-align: start;
-            border-bottom: none !important;
-            font-weight: bold;
-            color: $color-primary !important;
-            background-color: $color-tertiary !important;
-        }
-
+        letter-spacing: .06em;
+        color: var(--bs-primary) !important;
+        background: transparent !important;
+        border-bottom: 1px solid var(--mod-table-border) !important;
     }
 
-    tbody {
-        background-color: $color-primary;
-
-        td {
-            padding: 10px;
-        }
-
+    tbody td {
+        padding: 9px 14px;
+        border-bottom: 1px solid var(--mod-table-border);
+        color: var(--mod-primary-text);
+        font-weight: 400;
     }
 
+    tbody tr:last-child td { border-bottom: none; }
+
+    tbody tr:hover { background-color: var(--mod-table-row-hover); }
 }
 
+/* ==============================
+   Breadcrumb
+=============================== */
+
 .breadcrumb {
-    background-color: $color-primary;
+    background-color: var(--mod-table-body-bg);
+    border-radius: 0;
+    padding: 10px 16px;
+    font-weight: bold;
+
+    .breadcrumb-item + .breadcrumb-item::before {
+        color: var(--bs-primary);
+    }
+
+    .breadcrumb-item.active {
+        color: var(--bs-primary);
+    }
+
+    a {
+        color: var(--mod-primary-text);
+        &:hover { color: var(--bs-primary); }
+    }
+}
+
+/* ==============================
+   Pagination
+=============================== */
+
+.pagination {
+    .page-item {
+        .page-link {
+            background-color: var(--mod-page-link-bg);
+            border-color: var(--mod-page-link-border);
+            color: var(--mod-primary-text);
+            font-weight: bold;
+            transition: all .2s ease-in-out;
+
+            &:hover {
+                background-color: var(--bs-primary);
+                color: var(--mod-table-head-color);
+                border-color: var(--bs-primary);
+            }
+        }
+
+        &.active .page-link {
+            background-color: var(--bs-primary);
+            border-color: var(--bs-primary);
+            color: var(--mod-table-head-color);
+        }
+
+        &.disabled .page-link {
+            background-color: var(--mod-page-link-bg);
+            color: var(--mod-primary-text);
+            opacity: .45;
+        }
+    }
+}
+
+/* ==============================
+   Alerts
+=============================== */
+
+.alert {
+    border-radius: 0;
+    border-left-width: 4px;
+    font-weight: bold;
 }
 
 @import "layout.scss";

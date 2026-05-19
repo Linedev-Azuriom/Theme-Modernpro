@@ -1,5 +1,5 @@
 .shop-sidebar {
-    background-color: rgba(33, 34, 39, 0.4);
+    background-color: $color-primary-transparent;
     border: 3px solid $color-primary;
     padding: 25px 10px;
 
@@ -46,7 +46,7 @@
     .categories {
 
         a {
-            background-color: rgba(33, 34, 39, 0.8);
+            background-color: $color-primary-semi;
             padding: 10px 25px;
             font-size: 18px;
             text-transform: uppercase;
@@ -65,7 +65,7 @@
         }
 
         .category {
-            background-color: rgba(33, 34, 39, 0.8);
+            background-color: $color-primary-semi;
             padding: 10px 25px;
             font-size: 18px;
             text-transform: uppercase;
@@ -85,7 +85,7 @@
 
         .sub-category {
             margin-left: 10px !important;
-            background-color: rgba(33, 34, 39, 0.8);
+            background-color: $color-primary-semi;
             padding: 10px 25px;
             font-size: 18px;
             text-transform: uppercase;
