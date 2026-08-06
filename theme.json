@@ -1,9 +1,10 @@
 {
     "id": "modernpro",
     "name": "ModernPro",
-    "description": "Theme for Azuriom By Captain34 taken over by Latshow",
-    "version": "1.0.4",
+    "description": "Theme for Azuriom By Latshow",
+    "version": "3.1.0",
     "url": "",
+    "azuriom_api": "1.0.0",
     "authors": [
         "Latshow"
     ],

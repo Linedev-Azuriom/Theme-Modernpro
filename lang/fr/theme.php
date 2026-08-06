@@ -3,10 +3,6 @@
 return [
     'news_title' => 'Actualités',
     'footer_links_title' => 'Liens',
-    'na' => 'N/A',
-    'payment_title' => 'Paiement',
-    'advancedban_title' => 'AdvancedBan',
-    'credit' => 'Conçu avec ♥ par Captain34 repris par Latshow',
 
     'config' => [
         'subtitle' => 'Sous-titre de la page d\'accueil',
@@ -22,20 +18,39 @@ return [
         'teamspeak' => 'TeamSpeak',
         'instagram' => 'Instagram',
     ],
+    'credit' => 'Conçu avec ♥ par Latshow',
 
-    'punishments' => [
-        'ban' => 'Ban',
-        'mute' => 'Mute',
-        'kick' => 'Kick',
-        'warn' => 'Avertissement',
+    'vote_serveurliste' => 'Votez pour :name sur <span class="fw-bold">serveurliste.com</span>',
+
+    'promo' => [
+        'creator_role' => 'Développeur web & créateur de thèmes/plugins Azuriom',
+        'tag_themes'   => 'Thèmes Azuriom',
+        'my_sites'     => 'Mes sites',
+        'my_resources' => 'Mes ressources Azuriom',
+        'visit'        => 'Visiter',
+        'like'         => 'Liker',
+        'support'      => 'Support & tickets',
+        'tutorials'    => 'Tutoriels',
+        'type' => [
+            'plugin' => 'Plugin',
+            'theme'  => 'Thème',
+            'site'   => 'Site',
+        ],
+        'staff'        => 'Affichez l\'équipe de votre serveur avec style : profils, rôles, réseaux sociaux, avatars Minecraft et bien plus.',
+        'modernpro'    => 'Thème Azuriom moderne et épuré, idéal pour les serveurs Minecraft et jeux en ligne.',
+        'rainbow'      => 'Thème Azuriom hautement personnalisable avec un builder visuel de pages par sections et composants.',
+        'zodpress'     => 'Thème Azuriom inspiré de WordPress avec composants Blade et builder de pages intégré.',
+        'linedev'      => 'Boutique de thèmes et plugins Azuriom premium.',
+        'serveurliste' => 'Annuaire de serveurs de jeux francophones : Minecraft, FiveM et plus encore.',
+        'lank'         => 'Raccourcisseur de liens propre et rapide.',
     ],
 
-    'profile' => [
-        'uuid' => 'UUID',
-        '2fa_placeholder' => '123 456',
-    ],
-
-    'shop' => [
-        'coupon_code' => 'Code',
-    ],
+    'footer' => [
+        'liens' => [
+            'serveurliste' => [
+                'active' => 'Ne pas afficher que votre serveur est listé sur serveurliste.com',
+                'link' => 'Lien vers votre page Serveurliste. <a href="https://serveurliste.com/faq" target="_blank">Documentation</a>'
+            ],
+        ]
+    ]
 ];
