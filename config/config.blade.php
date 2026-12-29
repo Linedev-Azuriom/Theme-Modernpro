@@ -46,164 +46,16 @@
     </script>
 @endpush
 
-@push('styles')
-<style>
-/* LINEDEV PROMO BLOCK v2 -------------------------------------------------- */
-.ldp2-label{font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:.45rem;margin-bottom:.6rem;color:var(--bs-secondary-color,#6c757d);}
-.ldp2-label::before{content:'';width:3px;height:11px;border-radius:2px;background:var(--ldp2-c,#4f8ef7);flex-shrink:0;}
-.ldp2-accordion{border:1px solid var(--bs-border-color,#dee2e6);border-radius:.45rem;overflow:hidden;}
-details.ldp2-item{border-bottom:1px solid var(--bs-border-color,#dee2e6);}
-details.ldp2-item:last-child{border-bottom:none;}
-details.ldp2-item>summary{display:flex;align-items:center;gap:.45rem;padding:.55rem .8rem;cursor:pointer;list-style:none;user-select:none;transition:background .12s;}
-details.ldp2-item>summary::-webkit-details-marker{display:none;}
-details.ldp2-item>summary:hover{background:rgba(0,0,0,.03);}
-details.ldp2-item[open]>summary{background:rgba(0,0,0,.025);}
-.ldp2-name{font-size:.83rem;font-weight:600;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-.ldp2-badge{font-size:.56rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:.18em .5em;border-radius:20px;flex-shrink:0;}
-.ldp2-badge-success{background:rgba(32,201,151,.1);color:#198754;}
-.ldp2-badge-primary{background:rgba(79,142,247,.12);color:#0d6efd;}
-.ldp2-badge-secondary{background:rgba(108,117,125,.1);color:#6c757d;}
-.ldp2-pill{display:inline-flex;align-items:center;gap:.22rem;background:rgba(220,53,69,.07);border:1px solid rgba(220,53,69,.2);border-radius:20px;padding:.13rem .52rem;flex-shrink:0;}
-.ldp2-pill-n{font-size:.83rem;font-weight:800;color:#dc3545;line-height:1;}
-.ldp2-pill-ico{color:#dc3545;font-size:.62rem;}
-.ldp2-btn{display:inline-flex;align-items:center;gap:.22rem;padding:.17rem .62rem;border-radius:20px;font-size:.71rem;font-weight:600;border:1.5px solid;text-decoration:none!important;transition:background .14s,color .14s;line-height:1.4;flex-shrink:0;white-space:nowrap;}
-.ldp2-btn-like{color:#dc3545;border-color:rgba(220,53,69,.38);}
-.ldp2-btn-like:hover{background:#dc3545;color:#fff!important;border-color:#dc3545;}
-.ldp2-btn-visit{color:#0d6efd;border-color:rgba(13,110,253,.32);}
-.ldp2-btn-visit:hover{background:#0d6efd;color:#fff!important;border-color:#0d6efd;}
-.ldp2-chevron{font-size:.7rem;color:var(--bs-secondary-color,#6c757d);flex-shrink:0;line-height:1;}
-.ldp2-chevron i{display:inline-block;transition:transform .18s;}
-details.ldp2-item[open] .ldp2-chevron i{transform:rotate(180deg);}
-.ldp2-body{padding:.5rem .8rem .65rem;font-size:.78rem;color:var(--bs-secondary-color,#6c757d);line-height:1.5;border-top:1px solid var(--bs-border-color,#dee2e6);}
-.ldp2-creator{border:1px solid var(--bs-border-color,#dee2e6);border-radius:.45rem;padding:.8rem;margin-bottom:.75rem;display:flex;gap:.7rem;align-items:flex-start;}
-.ldp2-creator-ico{width:36px;height:36px;border-radius:.35rem;background:linear-gradient(135deg,#6366f1,#8b5cf6);display:flex;align-items:center;justify-content:center;color:#fff;font-size:1rem;flex-shrink:0;}
-.ldp2-creator-name{font-size:.86rem;font-weight:700;margin:0 0 .12rem;}
-.ldp2-creator-role{font-size:.73rem;color:var(--bs-secondary-color,#6c757d);margin:0 0 .45rem;line-height:1.35;}
-.ldp2-tags{display:flex;flex-wrap:wrap;gap:.28rem;}
-.ldp2-tag{font-size:.58rem;font-weight:600;padding:.16em .55em;border-radius:20px;background:rgba(99,102,241,.09);color:#6366f1;border:1px solid rgba(99,102,241,.2);}
-.ldp2-favicon{width:15px;height:15px;border-radius:2px;object-fit:contain;flex-shrink:0;}
-.ldp2-btn-discord{color:#5865F2;border-color:rgba(88,101,242,.35);}
-.ldp2-btn-discord:hover{background:#5865F2;color:#fff!important;border-color:#5865F2;}
-.ldp2-btn-tiktok{color:#010101;border-color:rgba(0,0,0,.25);}
-.ldp2-btn-tiktok:hover{background:#010101;color:#fff!important;border-color:#010101;}
-.ldp2-btn-youtube{color:#FF0000;border-color:rgba(255,0,0,.32);}
-.ldp2-btn-youtube:hover{background:#FF0000;color:#fff!important;border-color:#FF0000;}
-/* ------------------------------------------------------------------------- */
-</style>
-@endpush
-
 @section('content')
 
-    {{-- =====================================================================
-         BLOC PROMO LINEDEV — Identique dans toutes les ressources
-         Pour ajouter/retirer une ressource : modifier $promoAzuriom ou $promoExternal ci-dessous
-         ===================================================================== --}}
-    @php
-        $promoAzuriom = [
-            ['id' => 73,  'name' => 'Plugin Staff', 'type' => trans('theme::theme.promo.type.plugin'), 'type_color' => 'success', 'description' => trans('theme::theme.promo.staff')],
-            ['id' => 30,  'name' => 'Modern Pro',   'type' => trans('theme::theme.promo.type.theme'),  'type_color' => 'primary', 'description' => trans('theme::theme.promo.modernpro')],
-            ['id' => 71,  'name' => 'Rainbow',      'type' => trans('theme::theme.promo.type.theme'),  'type_color' => 'primary', 'description' => trans('theme::theme.promo.rainbow')],
-            ['id' => 171, 'name' => 'ZodPress',     'type' => trans('theme::theme.promo.type.theme'),  'type_color' => 'primary', 'description' => trans('theme::theme.promo.zodpress')],
-        ];
-        $promoExternal = [
-            ['name' => 'LineDev',      'url' => 'https://lank.li/linedev',        'type' => trans('theme::theme.promo.type.site'), 'type_color' => 'secondary', 'description' => trans('theme::theme.promo.linedev')],
-            ['name' => 'ServeurListe', 'url' => 'https://lank.li/serveurliste-1', 'type' => trans('theme::theme.promo.type.site'), 'type_color' => 'secondary', 'description' => trans('theme::theme.promo.serveurliste')],
-            ['name' => 'Lank',         'url' => 'https://lank.li/lank-li',        'type' => trans('theme::theme.promo.type.site'), 'type_color' => 'secondary', 'description' => trans('theme::theme.promo.lank')],
-        ];
-        $promoResources = array_map(function ($res) {
-            $res['likes']    = null;
-            $res['url']      = 'https://market.azuriom.com/resources/' . $res['id'];
-            $res['like_url'] = 'https://market.azuriom.com/resources/' . $res['id'] . '#if-you-like-the-theme-you-can-like-it';
-            try {
-                $resp = \Illuminate\Support\Facades\Http::timeout(2)
-                    ->get('https://market.azuriom.com/api/resources/' . $res['id']);
-                if ($resp->successful()) {
-                    $res['likes'] = $resp->json('likes');
-                }
-            } catch (\Throwable $e) {
-                // Timeout ou réseau — likes = null, la page ne plante pas
-            }
-            return $res;
-        }, $promoAzuriom);
-    @endphp
+    {{-- Chemins explicites : cette page peut aussi s'ouvrir quand ModernPro n'est pas le thème actif. --}}
+    @php(require_once themes()->path('config/promo.php', $theme))
+    {!! view()->file(themes()->path('config/promo.blade.php', $theme))->render() !!}
 
-    <div class="row g-3 mb-3">
-        <div class="col-12">
-            <div class="ldp2-creator">
-                <div class="ldp2-creator-ico"><i class="bi bi-code-slash"></i></div>
-                <div>
-                    <p class="ldp2-creator-name">Yoan Latchere — Latshow</p>
-                    <p class="ldp2-creator-role">{{ trans('theme::theme.promo.creator_role') }}</p>
-                    <div class="ldp2-tags">
-                        <span class="ldp2-tag">Vitrine</span>
-                        <span class="ldp2-tag">E-Commerce</span>
-                        <span class="ldp2-tag">Application Web</span>
-                        <span class="ldp2-tag">{{ trans('theme::theme.promo.tag_themes') }}</span>
-                        <span class="ldp2-tag">Plugins</span>
-                    </div>
-                    <div class="d-flex flex-wrap gap-2 mt-2">
-                        <a href="https://lank.li/discord-linedev" target="_blank" rel="noopener"
-                           class="ldp2-btn ldp2-btn-discord">
-                            <i class="bi bi-discord"></i> {{ trans('theme::theme.promo.support') }}
-                        </a>
-                        <a href="https://www.tiktok.com/@linedev_" target="_blank" rel="noopener"
-                           class="ldp2-btn ldp2-btn-tiktok">
-                            <i class="bi bi-tiktok"></i> @linedev_
-                        </a>
-                        <a href="https://www.youtube.com/playlist?list=PLEF6-BIiO7ACVXzouHHSg_gW75Pq5HPDd" target="_blank" rel="noopener"
-                           class="ldp2-btn ldp2-btn-youtube">
-                            <i class="bi bi-youtube"></i> {{ trans('theme::theme.promo.tutorials') }}
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="col-md-6">
-            <div class="ldp2-label" style="--ldp2-c:#6c757d">{{ trans('theme::theme.promo.my_sites') }}</div>
-            <div class="ldp2-accordion">
-                @foreach($promoExternal as $extItem)
-                    <details class="ldp2-item">
-                        <summary>
-                            <img src="https://www.google.com/s2/favicons?sz=32&domain={{ parse_url($extItem['url'], PHP_URL_HOST) }}"
-                                 width="15" height="15" class="ldp2-favicon" alt="">
-                            <span class="ldp2-name">{{ $extItem['name'] }}</span>
-                            <a href="{{ $extItem['url'] }}" target="_blank" rel="noopener"
-                               class="ldp2-btn ldp2-btn-visit" onclick="event.stopPropagation()">
-                                <i class="bi bi-arrow-up-right-square"></i> {{ trans('theme::theme.promo.visit') }}
-                            </a>
-                            <span class="ldp2-chevron"><i class="bi bi-chevron-down"></i></span>
-                        </summary>
-                        <div class="ldp2-body">{{ $extItem['description'] }}</div>
-                    </details>
-                @endforeach
-            </div>
-        </div>
-        <div class="col-md-6">
-            <div class="ldp2-label" style="--ldp2-c:#4f8ef7">{{ trans('theme::theme.promo.my_resources') }}</div>
-            <div class="ldp2-accordion">
-                @foreach($promoResources as $promoItem)
-                    <details class="ldp2-item">
-                        <summary>
-                            <span class="ldp2-name">{{ $promoItem['name'] }}</span>
-                            <span class="ldp2-badge ldp2-badge-{{ $promoItem['type_color'] }}">{{ $promoItem['type'] }}</span>
-                            <span class="ldp2-pill">
-                                <i class="bi bi-heart-fill ldp2-pill-ico"></i>
-                                <span class="ldp2-pill-n">{{ $promoItem['likes'] !== null ? $promoItem['likes'] : '--' }}</span>
-                            </span>
-                            <a href="{{ $promoItem['like_url'] }}" target="_blank" rel="noopener"
-                               class="ldp2-btn ldp2-btn-like" onclick="event.stopPropagation()">
-                                <i class="bi bi-heart"></i> {{ trans('theme::theme.promo.like') }}
-                            </a>
-                            <span class="ldp2-chevron"><i class="bi bi-chevron-down"></i></span>
-                        </summary>
-                        <div class="ldp2-body">{{ $promoItem['description'] }}</div>
-                    </details>
-                @endforeach
-            </div>
-        </div>
-    </div>
-    <hr class="my-3">
-    {{-- FIN BLOC PROMO LINEDEV --}}
+    {{-- Sans les textes du thème (thème inactif), l'encart n'aurait rien à afficher. --}}
+    @if(is_array(trans('theme::theme.promo.notice')) && ! modernpro_on_serveurliste())
+        {!! view()->file(themes()->path('config/serveurliste.blade.php', $theme))->render() !!}
+    @endif
 
     <form action="{{ route('admin.themes.config', $theme) }}" method="POST" id="configForm">
         @csrf
@@ -316,7 +168,7 @@ details.ldp2-item[open] .ldp2-chevron i{transform:rotate(180deg);}
         </div>
 
         <div class="d-flex justify-content-end">
-            <button type="submit" class="btn btn-primary px-4">
+            <button type="submit" class="btn btn-primary px-4" id="mpSaveButton">
                 <i class="bi bi-save me-1"></i> {{ trans('messages.actions.save') }}
             </button>
         </div>

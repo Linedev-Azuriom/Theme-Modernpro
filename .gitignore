@@ -1,2 +1,5 @@
 # Claude Code : configuration locale, propre a chaque machine
 .claude/
+
+# Outil de livraison et zips : gardes en local, depot public
+/deploy/
